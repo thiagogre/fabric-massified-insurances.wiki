@@ -1,4 +1,4 @@
-# Projeto de Arquitetura
+# Arquitetura geral
 ![image](https://github.com/user-attachments/assets/b94a7a4f-83ed-4efd-9ab1-6240c6c9343e)
 
 # Arquitetura da rede
